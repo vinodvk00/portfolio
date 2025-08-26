@@ -25,7 +25,7 @@ export const Contact = () => {
 
                         {/* Hover Card images - hidden on mobile for better UX */}
                         <div className="absolute bottom-full left-0 z-10 mb-2 hidden w-[40vw] max-w-xs scale-0 transform opacity-0 transition-all duration-300 ease-out group-hover:block group-hover:scale-100 group-hover:opacity-100 md:max-w-md">
-                            <div className="group/image relative overflow-hidden rounded-lg border border-gray-700">
+                            <div className="group/image relative overflow-hidden rounded-lg">
                                 <img
                                     src="./media/linkedin-profile-preview-mobile.webp"
                                     alt="LinkedIn Profile - Slanted"
