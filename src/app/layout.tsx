@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 
-import { Header } from '@/components/Header';
+import {Header} from '@/components/Header';
 import { ThemeProvider } from '@/components/theme-provider';
 
 import './globals.css';
@@ -22,7 +22,6 @@ export default function RootLayout({
     return (
         <html lang="en" className="dark">
             <body className={`${inter.className} bg-black text-white`}>
-                <Header />
                 <ThemeProvider
                     attribute="class"
                     defaultTheme="dark"
@@ -30,6 +29,7 @@ export default function RootLayout({
                     enableSystem={false}
                     disableTransitionOnChange
                 >
+                    <Header />
                     {children}
                 </ThemeProvider>
             </body>

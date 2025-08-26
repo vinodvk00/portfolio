@@ -1,4 +1,4 @@
-import { Github, Hand, Linkedin, Mail } from 'lucide-react';
+import { Github, Linkedin, Mail } from 'lucide-react';
 
 import Blog from '@/components/blog/Blog';
 import Contact from '@/components/contact/Contact';
@@ -7,37 +7,25 @@ import WorkExperience from '@/components/work/WorkSection';
 
 export default function Home() {
     return (
-        <main className="mx-24 min-h-screen px-6 py-20 font-mono text-gray-200">
+        <main className="min-h-screen px-4 py-20 font-mono text-gray-200 md:px-24">
             {/* Hero Section */}
-            <section id="about" className="scroll-mt-36">
+            <section
+                id="about"
+                className="scroll-mt-36 text-center md:text-left"
+            >
                 <div className="flex flex-col pb-8 md:flex-row md:items-start md:justify-between">
-                    <h1 className="text-4xl font-bold text-white md:w-1/3 md:text-6xl">
-                        <div className="mb-4 flex">
+                    <h1 className="text-3xl font-bold text-white sm:text-4xl md:w-1/3 md:text-6xl">
+                        <div className="mb-4 flex justify-center md:justify-start">
                             Hello
                             <img
                                 src="/chat-smile-2.svg"
                                 alt="smile"
-                                className="ml-0.5 h-6 w-6"
+                                className="ml-1.5 h-6 w-6"
                             />
                         </div>
                         I&apos;m Vinod
                     </h1>
-                    <div className="mt-6 text-2xl leading-relaxed md:mt-0 md:w-2/3">
-                        {/* A{" "}
-                        <span className="text-white font-semibold">
-                            Software Engineer
-                        </span>
-                        , 
-                        <span className="text-white font-semibold">
-                            JavaScript, TypeScript, C++, Java
-                        </span>
-                        , and experienced with{" "}
-                        <span className="text-white font-semibold">
-                            MERN, NestJS, and system design
-                        </span>
-                        . Passionate about building scalable apps, solving
-                        real-world problems, and mentoring peers in{" "}
-                        <span className="text-white font-semibold">DSA</span>. */}
+                    <div className="mt-6 text-lg leading-relaxed sm:text-xl md:mt-0 md:w-2/3 md:text-2xl">
                         <div>
                             a Software Engineer focused on building powerful,
                             scalable backend systems while delivering clean,
@@ -48,7 +36,7 @@ export default function Home() {
                 </div>
 
                 {/* Social Links */}
-                <div className="mt-8 flex gap-6">
+                <div className="mt-8 flex justify-center gap-6 md:justify-start">
                     <a
                         href="https://github.com/vinodvk00"
                         target="_blank"
@@ -72,14 +60,12 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Work/Projects Section */}
-            <Projects />
-
-            <WorkExperience />
-
-            <Blog />
-
-            <Contact />
+            <div className="space-y-16 md:space-y-24">
+                <Projects />
+                <WorkExperience />
+                <Blog />
+                <Contact />
+            </div>
         </main>
     );
 }

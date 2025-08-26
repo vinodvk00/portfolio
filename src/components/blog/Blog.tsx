@@ -29,29 +29,40 @@ const blogPosts: BlogPost[] = [
 
 export const Blog = () => {
     return (
-        <section id="blog" className="mt-24 scroll-mt-36">
+        <section id="blog" className="scroll-mt-36">
             <h2 className="mb-6 text-sm text-gray-500">
                 ~/blog/documentations
             </h2>
 
-            <div className="space-y-4 text-xl">
+            <div className="space-y-4 text-lg md:text-xl">
                 {blogPosts.map((post, index) => (
-                    <div key={index} className="group flex items-center gap-3">
-                        <BookOpen
-                            size={16}
-                            className={`${post.isBookmarked ? 'text-yellow-400' : 'text-gray-500'} flex-shrink-0`}
-                        />
-                        <a
-                            href={post.url}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-white transition-colors hover:text-gray-300"
-                        >
-                            {post.title}
-                        </a>
+                    <div
+                        key={index}
+                        className="group flex flex-wrap items-center gap-x-3 gap-y-1"
+                    >
+                        <div className="flex items-center gap-x-3">
+                            <BookOpen
+                                size={16}
+                                className={`${
+                                    post.isBookmarked
+                                        ? 'text-yellow-400'
+                                        : 'text-gray-500'
+                                } flex-shrink-0`}
+                            />
+                            <a
+                                href={post.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-white transition-colors hover:text-gray-300"
+                            >
+                                {post.title}
+                            </a>
+                        </div>
+
+                        {/* Container for read time info */}
                         <div className="flex items-center gap-2">
                             <Play size={12} className="text-yellow-400" />
-                            <span className="rounded bg-gray-800 px-2 py-1 text-sm text-gray-500">
+                            <span className="rounded bg-gray-800 px-2 py-1 text-xs whitespace-nowrap text-gray-400 md:text-sm">
                                 {post.readTime}
                             </span>
                         </div>
